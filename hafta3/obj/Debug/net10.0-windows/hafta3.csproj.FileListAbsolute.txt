@@ -1,0 +1,17 @@
+C:\Users\Pc\source\repos\hafta3\hafta3\bin\Debug\net10.0-windows\hafta3.exe
+C:\Users\Pc\source\repos\hafta3\hafta3\bin\Debug\net10.0-windows\hafta3.deps.json
+C:\Users\Pc\source\repos\hafta3\hafta3\bin\Debug\net10.0-windows\hafta3.runtimeconfig.json
+C:\Users\Pc\source\repos\hafta3\hafta3\bin\Debug\net10.0-windows\hafta3.dll
+C:\Users\Pc\source\repos\hafta3\hafta3\bin\Debug\net10.0-windows\hafta3.pdb
+C:\Users\Pc\source\repos\hafta3\hafta3\obj\Debug\net10.0-windows\hafta3.Form1.resources
+C:\Users\Pc\source\repos\hafta3\hafta3\obj\Debug\net10.0-windows\hafta3.csproj.GenerateResource.cache
+C:\Users\Pc\source\repos\hafta3\hafta3\obj\Debug\net10.0-windows\hafta3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pc\source\repos\hafta3\hafta3\obj\Debug\net10.0-windows\hafta3.AssemblyInfoInputs.cache
+C:\Users\Pc\source\repos\hafta3\hafta3\obj\Debug\net10.0-windows\hafta3.AssemblyInfo.cs
+C:\Users\Pc\source\repos\hafta3\hafta3\obj\Debug\net10.0-windows\hafta3.csproj.CoreCompileInputs.cache
+C:\Users\Pc\source\repos\hafta3\hafta3\obj\Debug\net10.0-windows\hafta3.dll
+C:\Users\Pc\source\repos\hafta3\hafta3\obj\Debug\net10.0-windows\refint\hafta3.dll
+C:\Users\Pc\source\repos\hafta3\hafta3\obj\Debug\net10.0-windows\hafta3.pdb
+C:\Users\Pc\source\repos\hafta3\hafta3\obj\Debug\net10.0-windows\hafta3.genruntimeconfig.cache
+C:\Users\Pc\source\repos\hafta3\hafta3\obj\Debug\net10.0-windows\ref\hafta3.dll
+C:\Users\Pc\source\repos\hafta3\hafta3\obj\Debug\net10.0-windows\hafta3.csproj.Up2Date
